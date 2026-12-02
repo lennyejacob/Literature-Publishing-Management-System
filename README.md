@@ -85,8 +85,8 @@ Open lab10_app.py and verify the credentials inside get_connection() match your 
 
 Python
 host="localhost",
-user="root",
-password="root",
+user="YOUR_USERNAME",
+password="YOUR_PASSWORD",
 database="publishing_lab9"
 Step 5: Run the Streamlit Application
 Bash
