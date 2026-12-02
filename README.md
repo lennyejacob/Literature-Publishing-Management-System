@@ -2,7 +2,7 @@
 
 An interactive web application built with **Python**, **Streamlit**, and **DB-API** for managing book records in the Literature & Publishing domain. It integrates both **SQLite** and **MySQL** databases to perform Create, Read, Update, and Delete (CRUD) operations through a web interface.
 
-**Live Application URL:** `<paste-your-streamlit-cloud-url-here>`
+**Live Application URL:** `[<paste-your-streamlit-cloud-url-here>](https://literature-publishing-management-system.streamlit.app/)`
 
 ---
 
@@ -92,3 +92,4 @@ Step 5: Run the Streamlit Application
 Bash
 streamlit run lab10_app.py
 The application will launch in your default browser at http://localhost:8501.
+```
